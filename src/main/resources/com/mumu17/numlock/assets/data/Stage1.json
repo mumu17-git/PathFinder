@@ -1,0 +1,14 @@
+{
+  "stageTitle": "四則演算の基礎",
+  "stageDescription": "この世界ではブロックをつなげる向きによって、計算の種類が変わります。例としてこのステージでは、右が足し算、左が引き算、上が掛け算、下が割り算です。ブロックをつなげて、指定された数を作りましょう。説明だけでは少しわかりにくいと思うので、実際にやってみましょう。",
+  "isAvailable": true,
+  "stageTimeLimit": 90,
+  "stageMoveLimit": 50,
+  "stageNumberRange": [1,9],
+  "targetNumberRange": [10,20],
+  "targetNumberRule": 0,
+  "stageNumberRule": 0,
+  "stageCount": 10,
+  "stageClearCountMin": 8,
+  "operatorsOrder": [0, 3, 1, 2]
+}

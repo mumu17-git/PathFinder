@@ -1,0 +1,14 @@
+{
+  "stageTitle": "小数派",
+  "stageDescription": "このステージでは、目標の数値が小数です。作成方法を工夫して、目標を達成してください。",
+  "isAvailable": true,
+  "stageTimeLimit": 60,
+  "stageMoveLimit": 15,
+  "stageNumberRange": [2,2,2,1,3,4,5],
+  "targetNumberRange": [1.5,2.5,3.5,4.5,5.5,6.5,7.5,8.5,9.5,10.5,11.5,12.5,13.5,14.5,15.5],
+  "targetNumberRule": 0,
+  "stageNumberRule": 0,
+  "stageCount": 10,
+  "stageClearCountMin": 9,
+  "operatorsOrder": [0, 3, 1, 2]
+}

@@ -1,0 +1,14 @@
+{
+  "stageTitle": "規則性",
+  "stageDescription": "このステージでは、ある規則によって盤面の数値や目標が定められています。規則性を見つけ出し、その規則に従って数値を組み合わせて指定された数を作りましょう。規則性を理解することで、より効率的に目標を達成できます。",
+  "isAvailable": true,
+  "stageTimeLimit": 60,
+  "stageMoveLimit": 10,
+  "stageNumberRange": [1],
+  "targetNumberRange": [3, 5, 8, 12, 17, 23, 30, 38, 47, 57, 68, 80],
+  "targetNumberRule": 1,
+  "stageNumberRule": 1,
+  "stageCount": 12,
+  "stageClearCountMin": 11,
+  "operatorsOrder": [0, 3, 1, 2]
+}

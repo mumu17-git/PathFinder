@@ -1,0 +1,14 @@
+{
+  "stageTitle": "足すことはできて\n引くこともできる",
+  "stageDescription": "このステージでは、加減算しか使用できません。また、使用できる数値にも制限があります。盤面の数値を加えたり、減らしたりして指定された数を作りましょう。",
+  "isAvailable": true,
+  "stageTimeLimit": 60,
+  "stageMoveLimit": 10,
+  "stageNumberRange": [5,9],
+  "targetNumberRange": [0,1,2,3,15,16,17,18,19,20,21,22,23],
+  "targetNumberRule": 0,
+  "stageNumberRule": 0,
+  "stageCount": 10,
+  "stageClearCountMin": 9,
+  "operatorsOrder": [1, 0, 1, 0]
+}

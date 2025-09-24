@@ -1,0 +1,14 @@
+{
+  "stageTitle": "成果得られず",
+  "stageDescription": "このステージでは、目標の数値が必ず0になっています。盤面の数値を用いて0を作り、目標を達成してください。",
+  "isAvailable": true,
+  "stageTimeLimit": 60,
+  "stageMoveLimit": 15,
+  "stageNumberRange": [1,9],
+  "targetNumberRange": [0],
+  "targetNumberRule": 0,
+  "stageNumberRule": 0,
+  "stageCount": 10,
+  "stageClearCountMin": 9,
+  "operatorsOrder": [0, 3, 1, 2]
+}

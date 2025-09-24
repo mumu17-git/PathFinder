@@ -1,0 +1,14 @@
+{
+  "stageTitle": "余が悪いのだ",
+  "stageDescription": "このステージには、大きな数値のみが配置されます。しかし、目標は小さな数字ばかりです。演算記号をしっかりと確認して、目標を達成してください。",
+  "isAvailable": true,
+  "stageTimeLimit": 60,
+  "stageMoveLimit": 15,
+  "stageNumberRange": [7,8,9,60,61,62],
+  "targetNumberRange": [4,5,6],
+  "targetNumberRule": 0,
+  "stageNumberRule": 0,
+  "stageCount": 10,
+  "stageClearCountMin": 9,
+  "operatorsOrder": [0, 5, 0, 5]
+}
